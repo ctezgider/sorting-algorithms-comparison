@@ -25,6 +25,7 @@ Currently implemented in all three languages:
 - Bubble Sort
 - Insertion Sort
 - Quick Sort
+- Merge Sort
 
 Each algorithm is implemented in a straightforward and idiomatic way for the
 respective language, without unnecessary optimizations that would distort
@@ -51,7 +52,7 @@ sorting-algorithms-comparison/
 │ ├── Benchmark.hs
 │ ├── BubbleSort.hs
 │ ├── InsertionSort.hs
-│ ├── InsertionSort.hs
+│ ├── MergeSort.hs
 │ └── QuickSort.hs
 └── README.md
 ```
